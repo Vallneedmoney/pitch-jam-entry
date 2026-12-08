@@ -8,12 +8,12 @@ Entry for [The Hundred-Play Pitch Jam](https://make.fun/bounty/u-stephenc98-the-
 
 `main.py` (Python 3 standard library only) writes one four-line game pitch to `/output/entry.txt`:
 
-> **Name:** Foldline
+> **Name:** The 4:47
 >
-> **Hook:** You fold paper cranes that smuggle one banned sentence each across a border that scans every bird, and a single crease in the wrong place gives you away.
+> **Hook:** You drive the last bus out of a city that forgets one street every night, and your passengers pay in memories to keep theirs.
 >
-> **Core loop:** A sentence flashes on screen, you pick three folds in ten seconds, then watch your crane fly past the scanner — one wrong fold tears the wing and the sentence falls.
+> **Core loop:** In the first thirty seconds you pick up three passengers, hear which street each one needs, and choose your route — every detour burns fuel you can never buy back.
 >
-> **Why replay:** Every run deals a new stack of 60 banned sentences, the scanner learns your favourite folds and starts checking them first, and each delivered crane unlocks a new paper with its own fold.
+> **Why replay:** The forgotten street changes every night, the roster is drawn from 47 regulars with conflicting destinations, and a rider you save remembers you and pays double next run.
 
-Run it with `python3 main.py`. Output is deterministic: two runs produce byte-identical files (552 chars, 99 words, exactly 4 lines — inside the 800-character / 120-word gate).
+Run it with `python3 main.py`. Output is deterministic: two runs produce byte-identical files (505 chars, 90 words, exactly 4 lines — inside the 800-character / 120-word gate).
